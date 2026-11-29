@@ -63,6 +63,32 @@ export const copyFaq = {
         ],
       },
       {
+        id: 'using-zuraio',
+        heading: 'Using Zuraio',
+        items: [
+          {
+            id: 'whatsapp-telegram',
+            q: 'Can we use Zuraio on WhatsApp or Telegram?',
+            a: 'Yes. Your team can ask questions, including voice messages, in the messaging apps you choose. Your administrator switches each channel on.',
+          },
+          {
+            id: 'budgets',
+            q: 'Can we set budgets?',
+            a: 'Yes. Administrators set budgets by month, quarter or year and choose whether Zuraio only notifies or also blocks at the limit.',
+          },
+          {
+            id: 'scheduled-tasks',
+            q: 'Can Zuraio run tasks on a schedule?',
+            a: 'Yes. A task can run once or on a schedule, and each run opens its own chat you can read. Drafts still wait for a person to approve them.',
+          },
+          {
+            id: 'translate-documents',
+            q: 'Can Zuraio translate a whole document?',
+            a: 'Yes, keeping layout, tables and charts.',
+          },
+        ],
+      },
+      {
         id: 'data-and-control',
         heading: 'Data and control',
         items: [
@@ -89,7 +115,7 @@ export const copyFaq = {
           {
             id: 'what-happens-if-an-ai-provider-changes-its-prices-or-terms',
             q: 'What happens if an AI provider changes its prices or terms?',
-            a: 'You switch to another model. Your data and your skills stay with you, because they\'re kept separate from the model.',
+            a: 'You switch to another model. Your company data and skills are kept separate from the model provider.',
           },
           {
             id: 'can-we-see-which-sources-were-used',
@@ -105,7 +131,7 @@ export const copyFaq = {
           {
             id: 'where-is-our-data-stored',
             q: 'Where is our data stored?',
-            a: 'In Swiss hosting at Infomaniak (ISO 27001:2022). Hybrid and on-premise set-ups are possible on request.',
+            a: 'In Swiss hosting at Infomaniak. Hybrid and on-premise set-ups are possible on request.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',
@@ -196,6 +222,32 @@ export const copyFaq = {
         ],
       },
       {
+        id: 'using-zuraio',
+        heading: 'Zuraio im Einsatz',
+        items: [
+          {
+            id: 'whatsapp-telegram',
+            q: 'Können wir Zuraio über WhatsApp oder Telegram nutzen?',
+            a: 'Ja. Ihr Team kann Fragen stellen, auch per Sprachnachricht, in den Messaging-Apps, die Sie wählen. Ihr Administrator schaltet jeden Kanal ein.',
+          },
+          {
+            id: 'budgets',
+            q: 'Können wir Budgets setzen?',
+            a: 'Ja. Administratoren setzen Budgets pro Monat, Quartal oder Jahr und wählen, ob Zuraio nur meldet oder auch bei Erreichen des Limits stoppt.',
+          },
+          {
+            id: 'scheduled-tasks',
+            q: 'Kann Zuraio Aufgaben nach Plan ausführen?',
+            a: 'Ja. Eine Aufgabe kann einmalig oder nach Plan laufen, und jeder Lauf öffnet einen eigenen Chat, den Sie lesen können. Entwürfe warten weiterhin auf die Freigabe durch eine Person.',
+          },
+          {
+            id: 'translate-documents',
+            q: 'Kann Zuraio ein ganzes Dokument übersetzen?',
+            a: 'Ja, mit Beibehaltung von Layout, Tabellen und Diagrammen.',
+          },
+        ],
+      },
+      {
         id: 'data-and-control',
         heading: 'Daten und Kontrolle',
         items: [
@@ -222,7 +274,7 @@ export const copyFaq = {
           {
             id: 'what-happens-if-an-ai-provider-changes-its-prices-or-terms',
             q: 'Was passiert, wenn ein KI-Anbieter Preise oder Bedingungen ändert?',
-            a: 'Sie wechseln zu einem anderen Modell. Ihre Daten und Ihre Skills bleiben bei Ihnen, weil sie vom Modell getrennt sind.',
+            a: 'Sie wechseln zu einem anderen Modell. Ihre Firmendaten und Skills sind vom Modellanbieter getrennt.',
           },
           {
             id: 'can-we-see-which-sources-were-used',
@@ -238,7 +290,7 @@ export const copyFaq = {
           {
             id: 'where-is-our-data-stored',
             q: 'Wo werden unsere Daten gespeichert?',
-            a: 'Im Schweizer Hosting bei Infomaniak (ISO 27001:2022). Hybride Lösungen oder der Betrieb auf eigenen Servern sind auf Anfrage möglich.',
+            a: 'Im Schweizer Hosting bei Infomaniak. Hybride Lösungen oder der Betrieb auf eigenen Servern sind auf Anfrage möglich.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',
@@ -329,6 +381,32 @@ export const copyFaq = {
         ],
       },
       {
+        id: 'using-zuraio',
+        heading: 'Utiliser Zuraio',
+        items: [
+          {
+            id: 'whatsapp-telegram',
+            q: 'Pouvons-nous utiliser Zuraio sur WhatsApp ou Telegram?',
+            a: 'Oui. Votre équipe peut poser des questions, y compris par messages vocaux, dans les applications de messagerie que vous choisissez. Votre administrateur active chaque canal.',
+          },
+          {
+            id: 'budgets',
+            q: 'Pouvons-nous définir des budgets?',
+            a: 'Oui. Les administrateurs fixent des budgets par mois, trimestre ou année et choisissent si Zuraio seulement prévient ou bloque aussi à la limite.',
+          },
+          {
+            id: 'scheduled-tasks',
+            q: 'Zuraio peut-il exécuter des tâches selon un calendrier?',
+            a: 'Oui. Une tâche peut s’exécuter une fois ou selon un calendrier, et chaque exécution ouvre sa propre discussion que vous pouvez lire. Les brouillons attendent toujours la validation d’une personne.',
+          },
+          {
+            id: 'translate-documents',
+            q: 'Zuraio peut-il traduire un document entier?',
+            a: 'Oui, en conservant la mise en page, les tableaux et les graphiques.',
+          },
+        ],
+      },
+      {
         id: 'data-and-control',
         heading: 'Données et contrôle',
         items: [
@@ -355,7 +433,7 @@ export const copyFaq = {
           {
             id: 'what-happens-if-an-ai-provider-changes-its-prices-or-terms',
             q: 'Que se passe-t-il si un fournisseur d’IA modifie ses prix ou ses conditions?',
-            a: 'Vous passez à un autre modèle. Vos données et vos skills restent chez vous, car ils sont séparés du modèle.',
+            a: 'Vous passez à un autre modèle. Les données de votre entreprise et les skills sont séparés du fournisseur du modèle.',
           },
           {
             id: 'can-we-see-which-sources-were-used',
@@ -371,7 +449,7 @@ export const copyFaq = {
           {
             id: 'where-is-our-data-stored',
             q: 'Où nos données sont-elles stockées?',
-            a: 'Dans l’hébergement suisse d’Infomaniak (ISO 27001:2022). Des solutions hybrides ou sur vos propres serveurs sont possibles sur demande.',
+            a: 'Dans l’hébergement suisse d’Infomaniak. Des solutions hybrides ou sur vos propres serveurs sont possibles sur demande.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',
@@ -462,6 +540,32 @@ export const copyFaq = {
         ],
       },
       {
+        id: 'using-zuraio',
+        heading: 'Usare Zuraio',
+        items: [
+          {
+            id: 'whatsapp-telegram',
+            q: 'Possiamo usare Zuraio su WhatsApp o Telegram?',
+            a: 'Sì. Il vostro team può fare domande, anche con messaggi vocali, nelle app di messaggistica che scegliete. Il vostro amministratore attiva ogni canale.',
+          },
+          {
+            id: 'budgets',
+            q: 'Possiamo impostare dei budget?',
+            a: 'Sì. Gli amministratori impostano budget per mese, trimestre o anno e scelgono se Zuraio avvisa soltanto o blocca anche al raggiungimento del limite.',
+          },
+          {
+            id: 'scheduled-tasks',
+            q: 'Zuraio può eseguire compiti secondo un calendario?',
+            a: 'Sì. Un compito può girare una volta o secondo un calendario, e ogni esecuzione apre una chat dedicata che potete leggere. Le bozze attendono comunque l’approvazione di una persona.',
+          },
+          {
+            id: 'translate-documents',
+            q: 'Zuraio può tradurre un documento intero?',
+            a: 'Sì, mantenendo layout, tabelle e grafici.',
+          },
+        ],
+      },
+      {
         id: 'data-and-control',
         heading: 'Dati e controllo',
         items: [
@@ -488,7 +592,7 @@ export const copyFaq = {
           {
             id: 'what-happens-if-an-ai-provider-changes-its-prices-or-terms',
             q: 'Cosa succede se un fornitore di IA cambia prezzi o condizioni?',
-            a: 'Passate a un altro modello. I vostri dati e le vostre skill restano da voi, perché sono separati dal modello.',
+            a: 'Passate a un altro modello. I dati aziendali e le skill sono separati dal fornitore del modello.',
           },
           {
             id: 'can-we-see-which-sources-were-used',
@@ -504,7 +608,7 @@ export const copyFaq = {
           {
             id: 'where-is-our-data-stored',
             q: 'Dove vengono archiviati i nostri dati?',
-            a: 'Nell’hosting svizzero di Infomaniak (ISO 27001:2022). Soluzioni ibride o sui vostri server sono possibili su richiesta.',
+            a: 'Nell’hosting svizzero di Infomaniak. Soluzioni ibride o sui vostri server sono possibili su richiesta.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',

@@ -2,6 +2,47 @@
 
 export const INTEGRATIONS_LOCALES = ['de', 'en', 'fr', 'it'];
 
+const LIST_LABELS = {
+  en: {
+    availableTitle: 'Available',
+    availableNote: 'We run this today.',
+    onRequestTitle: 'On request',
+    onRequestNote: 'We build it with you and give a time and cost in the first call.',
+  },
+  de: {
+    availableTitle: 'Verfügbar',
+    availableNote: 'Das betreiben wir heute.',
+    onRequestTitle: 'Auf Anfrage',
+    onRequestNote: 'Wir bauen es mit Ihnen und nennen Zeit und Aufwand im ersten Gespräch.',
+  },
+  fr: {
+    availableTitle: 'Disponible',
+    availableNote: 'Nous l’exploitons aujourd’hui.',
+    onRequestTitle: 'Sur demande',
+    onRequestNote: 'Nous le développons avec vous et annonçons le délai et le coût lors du premier entretien.',
+  },
+  it: {
+    availableTitle: 'Disponibile',
+    availableNote: 'Lo gestiamo oggi.',
+    onRequestTitle: 'Su richiesta',
+    onRequestNote: 'Lo realizziamo con voi e indichiamo tempi e costi nel primo colloquio.',
+  },
+};
+
+const AVAILABLE = {
+  en: 'Microsoft 365 (Entra sign-in, Outlook, SharePoint, Teams) · bexio · Abacus · Klara · Proffix · Odoo · HubSpot',
+  de: 'Microsoft 365 (Entra-Anmeldung, Outlook, SharePoint, Teams) · bexio · Abacus · Klara · Proffix · Odoo · HubSpot',
+  fr: 'Microsoft 365 (connexion Entra, Outlook, SharePoint, Teams) · bexio · Abacus · Klara · Proffix · Odoo · HubSpot',
+  it: 'Microsoft 365 (accesso Entra, Outlook, SharePoint, Teams) · bexio · Abacus · Klara · Proffix · Odoo · HubSpot',
+};
+
+const ON_REQUEST = {
+  en: 'Google Workspace and AWS sign-in (built, not yet tested with a live tenant) · all other business systems · CAD, BIM and 3D tools',
+  de: 'Google Workspace und AWS-Anmeldung (gebaut, noch nicht mit einem Live-Mandanten getestet) · alle übrigen Geschäftssysteme · CAD-, BIM- und 3D-Werkzeuge',
+  fr: 'Google Workspace et connexion AWS (développés, pas encore testés avec un tenant en production) · tous les autres systèmes métiers · outils CAO, BIM et 3D',
+  it: 'Google Workspace e accesso AWS (costruiti, non ancora testati con un tenant live) · tutti gli altri sistemi aziendali · strumenti CAD, BIM e 3D',
+};
+
 const GROUPS = {
   en: [
     {
@@ -151,9 +192,13 @@ export const copyIntegrations = {
       sub: 'Ihr Team arbeitet weiter in den Werkzeugen, die es kennt: von bexio und Klara über Microsoft 365 bis zu Revit und ArchiCAD. Zuraio verbindet sich damit, so ist Ihr Wissen an einem Ort, ohne dass Sie es verschieben.',
     },
     swissBand: {
-      heading: 'In Tagen verbunden, nicht in Monaten.',
-      intro: 'Bei der Schweizer Software, mit der die meisten KMU arbeiten, ist die Verbindung schnell eingerichtet.',
+      heading: 'Wir nennen Ihnen im ersten Gespräch eine Zeit für Ihr System.',
+      intro:
+        'bexio: Rechnungen, Kontakte und zugehörige Daten über die offizielle Schnittstelle von bexio. Die API deckt nicht die gesamte Buchhaltung ab.',
     },
+    listLabels: LIST_LABELS.de,
+    availableSystems: AVAILABLE.de,
+    onRequestSystems: ON_REQUEST.de,
     allHeading: 'Womit sich Zuraio verbindet.',
     groups: GROUPS.de,
     groupsNote:
@@ -163,6 +208,10 @@ export const copyIntegrations = {
       cards: [
         { title: 'Fertige Connectoren', body: 'für verbreitete Systeme.' },
         { title: 'APIs', body: 'für Geschäftssoftware mit Standardschnittstelle.' },
+        {
+          title: 'Local Connector',
+          body: 'teilt einen Ordner von Ihrem Computer für die Anbindung.',
+        },
         { title: 'MCP', body: 'der offene Standard, um KI mit Werkzeugen zu verbinden.' },
         {
           title: 'Eigene Connectoren',
@@ -197,9 +246,13 @@ export const copyIntegrations = {
       sub: 'Your team keeps working in the tools it knows: from bexio and Klara to Microsoft 365, Revit and ArchiCAD. Zuraio connects to them, so your knowledge is in one place without moving it anywhere.',
     },
     swissBand: {
-      heading: 'Connected in days, not months.',
-      intro: 'For the Swiss software most SMEs run on, the connection is quick to set up.',
+      heading: 'We give you a time for your system in the first call.',
+      intro:
+        'bexio: invoices, contacts and related data through bexio\'s official interface. The API does not cover full accounting.',
     },
+    listLabels: LIST_LABELS.en,
+    availableSystems: AVAILABLE.en,
+    onRequestSystems: ON_REQUEST.en,
     allHeading: 'Everything Zuraio connects to.',
     groups: GROUPS.en,
     groupsNote:
@@ -209,6 +262,7 @@ export const copyIntegrations = {
       cards: [
         { title: 'Ready connectors', body: 'for common systems.' },
         { title: 'APIs', body: 'for business software with a standard interface.' },
+        { title: 'Local Connector', body: 'shares a folder from your computer for connection.' },
         { title: 'MCP', body: 'the open standard for connecting AI to tools.' },
         { title: 'Custom connectors', body: 'for your own or industry-specific systems.' },
       ],
@@ -240,9 +294,13 @@ export const copyIntegrations = {
       sub: 'Votre équipe continue de travailler avec les outils qu’elle connaît : de bexio et Klara à Microsoft 365, Revit et ArchiCAD. Zuraio s’y connecte, pour que vos connaissances soient réunies sans rien déplacer.',
     },
     swissBand: {
-      heading: 'Connecté en quelques jours, pas en quelques mois.',
-      intro: 'Pour les logiciels suisses qu’utilisent la plupart des PME, la connexion se met en place rapidement.',
+      heading: 'Nous vous annonçons un délai pour votre système lors du premier entretien.',
+      intro:
+        'bexio : factures, contacts et données connexes via l’interface officielle de bexio. L’API ne couvre pas toute la comptabilité.',
     },
+    listLabels: LIST_LABELS.fr,
+    availableSystems: AVAILABLE.fr,
+    onRequestSystems: ON_REQUEST.fr,
     allHeading: 'Tout ce à quoi Zuraio se connecte.',
     groups: GROUPS.fr,
     groupsNote:
@@ -252,6 +310,7 @@ export const copyIntegrations = {
       cards: [
         { title: 'Connecteurs prêts à l’emploi', body: 'pour les systèmes courants.' },
         { title: 'API', body: 'pour les logiciels de gestion dotés d’une interface standard.' },
+        { title: 'Local Connector', body: 'partage un dossier de votre ordinateur pour la connexion.' },
         { title: 'MCP', body: 'le standard ouvert pour connecter l’IA aux outils.' },
         { title: 'Connecteurs sur mesure', body: 'pour vos propres systèmes ou ceux de votre branche.' },
       ],
@@ -283,9 +342,13 @@ export const copyIntegrations = {
       sub: 'Il vostro team continua a lavorare con gli strumenti che conosce: da bexio e Klara a Microsoft 365, Revit e ArchiCAD. Zuraio si collega a questi strumenti, così le vostre conoscenze sono riunite senza spostarle.',
     },
     swissBand: {
-      heading: 'Collegato in pochi giorni, non in mesi.',
-      intro: 'Per i software svizzeri usati dalla maggior parte delle PMI, il collegamento si configura in fretta.',
+      heading: 'Vi indichiamo i tempi per il vostro sistema nel primo colloquio.',
+      intro:
+        'bexio: fatture, contatti e dati correlati tramite l’interfaccia ufficiale di bexio. L’API non copre l’intera contabilità.',
     },
+    listLabels: LIST_LABELS.it,
+    availableSystems: AVAILABLE.it,
+    onRequestSystems: ON_REQUEST.it,
     allHeading: 'Tutto ciò a cui Zuraio si collega.',
     groups: GROUPS.it,
     groupsNote:
@@ -295,6 +358,7 @@ export const copyIntegrations = {
       cards: [
         { title: 'Connettori pronti', body: 'per i sistemi più diffusi.' },
         { title: 'API', body: 'per i software gestionali con un’interfaccia standard.' },
+        { title: 'Local Connector', body: 'condivide una cartella dal vostro computer per la connessione.' },
         { title: 'MCP', body: 'lo standard aperto per collegare l’IA agli strumenti.' },
         { title: 'Connettori su misura', body: 'per i vostri sistemi o quelli del vostro settore.' },
       ],

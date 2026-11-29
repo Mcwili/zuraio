@@ -95,7 +95,7 @@
           {
             id: 'where-is-our-data-stored',
             q: 'Où nos données sont-elles stockées?',
-            a: 'Dans l’hébergement suisse d’Infomaniak (ISO 27001:2022). Des solutions hybrides ou sur vos propres serveurs sont possibles sur demande.',
+            a: 'Dans l’hébergement suisse d’Infomaniak. Des solutions hybrides ou sur vos propres serveurs sont possibles sur demande.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',
@@ -229,7 +229,7 @@
           {
             id: 'where-is-our-data-stored',
             q: 'Dove vengono archiviati i nostri dati?',
-            a: 'Nell’hosting svizzero di Infomaniak (ISO 27001:2022). Soluzioni ibride o sui vostri server sono possibili su richiesta.',
+            a: 'Nell’hosting svizzero di Infomaniak. Soluzioni ibride o sui vostri server sono possibili su richiesta.',
           },
           {
             id: 'can-external-ai-models-be-switched-off',

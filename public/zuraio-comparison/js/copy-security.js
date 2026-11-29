@@ -18,9 +18,15 @@ export const copySecurity = {
       sub: 'Gehostet bei Infomaniak in der Schweiz. Der Zugriff folgt Ihren bestehenden Berechtigungen, und nichts wird ohne Ihr OK versendet.',
       trust: [
         'Gehostet bei Infomaniak in der Schweiz',
-        'ISO 27001:2022',
         'Ihre Daten werden nie zum Trainieren von KI-Modellen verwendet',
       ],
+    },
+    adminControls: {
+      heading: 'Was Ihre Administration steuert',
+      body: 'Administratoren legen fest, wer welche Skills, Werkzeuge und Modelle nutzen darf. Sie weisen Datenklassen zu, setzen Budgets pro Monat, Quartal oder Jahr und prüfen eine Aufzeichnung von Anfragen, Quellen und Freigaben. Das Firmenwissen ist in Bereichen organisiert, und jeder Bereich hat eigene Leserechte.',
+    },
+    entra: {
+      body: 'Bei der Anmeldung über Microsoft richtet Ihre IT die Anwendung in Ihrer eigenen Microsoft Entra ein und hält den Schlüssel. Sie können die Verbindung jederzeit abschalten.',
     },
     promises: {
       heading: 'Worauf Sie sich verlassen können.',
@@ -118,9 +124,15 @@ export const copySecurity = {
       sub: 'Hosted by Infomaniak in Switzerland. Access follows your existing permissions, and nothing is sent without your OK.',
       trust: [
         'Hosted by Infomaniak in Switzerland',
-        'ISO 27001:2022',
         'Your data is never used to train AI models',
       ],
+    },
+    adminControls: {
+      heading: 'What your administrator controls',
+      body: 'Administrators decide who can use which skills, tools and models. They assign data classes, set budgets by month, quarter or year, and review a record of requests, sources and approvals. Company knowledge is organised in areas, and each area has its own read rights.',
+    },
+    entra: {
+      body: 'For Microsoft sign-in, your IT creates the application in your own Microsoft Entra and holds the key. You can switch it off at any time.',
     },
     promises: {
       heading: 'What you can rely on.',
@@ -218,9 +230,15 @@ export const copySecurity = {
       sub: 'Hébergé par Infomaniak en Suisse. L’accès suit vos autorisations existantes, et rien n’est envoyé sans votre feu vert.',
       trust: [
         'Hébergé par Infomaniak en Suisse',
-        'ISO 27001:2022',
         'Vos données ne servent jamais à entraîner des modèles d’IA',
       ],
+    },
+    adminControls: {
+      heading: 'Ce que votre administrateur contrôle',
+      body: 'Les administrateurs décident qui peut utiliser quels skills, outils et modèles. Ils attribuent des classes de données, fixent des budgets par mois, trimestre ou année, et consultent une trace des demandes, des sources et des validations. Les connaissances de l’entreprise sont organisées par domaines, et chaque domaine a ses propres droits de lecture.',
+    },
+    entra: {
+      body: 'Pour la connexion Microsoft, votre informatique crée l’application dans votre propre Microsoft Entra et détient la clé. Vous pouvez la désactiver à tout moment.',
     },
     promises: {
       heading: 'Ce sur quoi vous pouvez compter.',
@@ -318,9 +336,15 @@ export const copySecurity = {
       sub: 'Hosting presso Infomaniak in Svizzera. L’accesso segue le vostre autorizzazioni esistenti, e nulla viene inviato senza il vostro via libera.',
       trust: [
         'Hosting presso Infomaniak in Svizzera',
-        'ISO 27001:2022',
         'I vostri dati non vengono mai usati per addestrare modelli di IA',
       ],
+    },
+    adminControls: {
+      heading: 'Cosa controlla il vostro amministratore',
+      body: 'Gli amministratori decidono chi può usare quali skill, strumenti e modelli. Assegnano classi di dati, impostano budget per mese, trimestre o anno e rivedono una registrazione di richieste, fonti e approvazioni. Le conoscenze aziendali sono organizzate per aree, e ogni area ha i propri diritti di lettura.',
+    },
+    entra: {
+      body: 'Per l’accesso con Microsoft, la vostra informatica crea l’applicazione nel vostro Microsoft Entra e conserva la chiave. Potete disattivarla in qualsiasi momento.',
     },
     promises: {
       heading: 'Su cosa potete contare.',

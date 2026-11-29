@@ -26,7 +26,6 @@
       ctaMicro: 'Avec vos propres exemples. Sans engagement.',
       trust: [
         'Hébergé par Infomaniak en Suisse',
-        'ISO 27001:2022',
         'Fonctionne avec bexio, Abacus et Microsoft 365',
       ],
       imageAlt:
@@ -98,7 +97,7 @@
       cards: [
         {
           title: 'Hébergement suisse, IA de votre choix',
-          body: 'Hébergé par Infomaniak en Suisse (ISO 27001:2022). Les autres modèles d’IA sont signalés, et seul le contenu de la tâche concernée leur est transmis.',
+          body: 'Hébergé par Infomaniak en Suisse. Les autres modèles d’IA sont signalés, et seul le contenu de la tâche concernée leur est transmis.',
         },
         {
           title: 'L’accès suit vos règles',
@@ -190,7 +189,6 @@
       ctaMicro: 'Con i vostri esempi. Senza impegno.',
       trust: [
         'Hosting presso Infomaniak in Svizzera',
-        'ISO 27001:2022',
         'Funziona con bexio, Abacus e Microsoft 365',
       ],
       imageAlt:
@@ -262,7 +260,7 @@
       cards: [
         {
           title: 'Hosting svizzero, IA a vostra scelta',
-          body: 'Hosting presso Infomaniak in Svizzera (ISO 27001:2022). Gli altri modelli di IA sono contrassegnati, e ricevono solo il contenuto del compito in questione.',
+          body: 'Hosting presso Infomaniak in Svizzera. Gli altri modelli di IA sono contrassegnati, e ricevono solo il contenuto del compito in questione.',
         },
         {
           title: 'L’accesso segue le vostre regole',

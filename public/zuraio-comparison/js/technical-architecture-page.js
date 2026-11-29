@@ -192,6 +192,14 @@ function renderMain(copy) {
         <div class="alt-section-head"><h2>${copy.recorded.heading}</h2></div>
         <p class="lede alt-sub-max alt-tech-recorded-intro">${copy.recorded.intro}</p>
         <div class="alt-recorded-grid">${recordedHtml(copy.recorded)}</div>
+        ${
+          copy.controlSettings
+            ? `<div class="alt-section-head" style="margin-top: 2.5rem;">
+          <h2>${copy.controlSettings.heading}</h2>
+          <p class="lede alt-sub-max">${copy.controlSettings.body}</p>
+        </div>`
+            : ''
+        }
       </div>
     </section>
 

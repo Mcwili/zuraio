@@ -28,15 +28,21 @@ function wordmarkCardsHtml() {
   ).join('');
 }
 
-function groupsHtml(groups) {
-  return groups
-    .map(
-      (g) => `<div class="alt-int-group">
-        <h3 class="alt-int-group__title">${g.title}</h3>
-        <p class="alt-int-group__systems">${g.systems}</p>
-      </div>`,
-    )
-    .join('');
+function availabilityHtml(copy) {
+  const labels = copy.listLabels;
+  if (!labels || !copy.availableSystems) return '';
+  return `<div class="alt-int-availability">
+    <div class="alt-int-group">
+      <h3 class="alt-int-group__title">${labels.availableTitle}</h3>
+      <p class="alt-int-group__note">${labels.availableNote}</p>
+      <p class="alt-int-group__systems">${copy.availableSystems}</p>
+    </div>
+    <div class="alt-int-group">
+      <h3 class="alt-int-group__title">${labels.onRequestTitle}</h3>
+      <p class="alt-int-group__note">${labels.onRequestNote}</p>
+      <p class="alt-int-group__systems">${copy.onRequestSystems}</p>
+    </div>
+  </div>`;
 }
 
 function connectCardsHtml(cards) {
@@ -80,7 +86,7 @@ function renderMain(copy) {
         <div class="alt-section-head">
           <h2>${copy.allHeading}</h2>
         </div>
-        <div class="alt-int-groups">${groupsHtml(copy.groups)}</div>
+        <div class="alt-int-groups">${availabilityHtml(copy)}</div>
         <p class="alt-int-groups-note">${copy.groupsNote}</p>
       </div>
     </section>

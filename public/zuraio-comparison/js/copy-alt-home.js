@@ -27,9 +27,9 @@ export const copyAltHome = {
       cta: '30-Minuten-Demo buchen',
       ctaMicro: 'Mit Ihren eigenen Beispielen. Unverbindlich.',
       trust: [
-        'Gehostet bei Infomaniak in der Schweiz',
-        'ISO 27001:2022',
+        'Schweizer Hosting als Standard',
         'Arbeitet mit bexio, Abacus und Microsoft 365',
+        'Ihre Daten werden nie zum Trainieren von KI-Modellen verwendet',
       ],
       imageAlt:
         'Zuraio entwirft aus drei Quellen eine Antwort auf eine Kunden-E-Mail und markiert einen fehlenden Preis zur Prüfung vor dem Versand',
@@ -95,7 +95,7 @@ export const copyAltHome = {
       cards: [
         {
           title: 'Schweizer Hosting, Ihre Wahl der KI',
-          body: 'Gehostet bei Infomaniak in der Schweiz (ISO 27001:2022). Andere KI-Modelle sind gekennzeichnet; nur der Inhalt dieser Aufgabe geht dorthin.',
+          body: 'Gehostet in der Schweiz. Andere KI-Modelle sind gekennzeichnet; nur der Inhalt dieser Aufgabe geht dorthin.',
         },
         {
           title: 'Zugriff nach Ihren Regeln',
@@ -185,9 +185,9 @@ export const copyAltHome = {
       cta: 'Book a 30-minute demo',
       ctaMicro: 'With your own examples. No commitment.',
       trust: [
-        'Hosted by Infomaniak in Switzerland',
-        'ISO 27001:2022',
+        'Swiss hosting as standard',
         'Works with bexio, Abacus and Microsoft 365',
+        'Your data is never used to train AI models',
       ],
       imageAlt:
         'Zuraio drafts a reply to a client email from three sources and flags a missing price for you to check before sending',
@@ -253,7 +253,7 @@ export const copyAltHome = {
       cards: [
         {
           title: 'Swiss hosting, your choice of AI',
-          body: 'Hosted by Infomaniak in Switzerland (ISO 27001:2022). Other AI models are labelled, and only that task\'s content goes to them.',
+          body: 'Hosted in Switzerland. Other AI models are labelled, and only that task\'s content goes to them.',
         },
         {
           title: 'Access follows your rules',
@@ -343,9 +343,9 @@ export const copyAltHome = {
       cta: 'Réserver une démo de 30 minutes',
       ctaMicro: 'Avec vos propres exemples. Sans engagement.',
       trust: [
-        'Hébergé par Infomaniak en Suisse',
-        'ISO 27001:2022',
+        'Hébergement suisse en standard',
         'Fonctionne avec bexio, Abacus et Microsoft 365',
+        'Vos données ne servent jamais à entraîner des modèles d’IA',
       ],
       imageAlt:
         'Zuraio rédige une réponse à l’e-mail d’un client à partir de trois sources et signale un prix manquant à vérifier avant l’envoi',
@@ -411,7 +411,7 @@ export const copyAltHome = {
       cards: [
         {
           title: 'Hébergement suisse, IA de votre choix',
-          body: 'Hébergé par Infomaniak en Suisse (ISO 27001:2022). Les autres modèles d’IA sont signalés, et seul le contenu de la tâche concernée leur est transmis.',
+          body: 'Hébergé en Suisse. Les autres modèles d’IA sont signalés, et seul le contenu de la tâche concernée leur est transmis.',
         },
         {
           title: 'L’accès suit vos règles',
@@ -501,9 +501,9 @@ export const copyAltHome = {
       cta: 'Prenotare una demo di 30 minuti',
       ctaMicro: 'Con i vostri esempi. Senza impegno.',
       trust: [
-        'Hosting presso Infomaniak in Svizzera',
-        'ISO 27001:2022',
+        'Hosting svizzero di serie',
         'Funziona con bexio, Abacus e Microsoft 365',
+        'I vostri dati non vengono mai usati per addestrare modelli di IA',
       ],
       imageAlt:
         'Zuraio prepara una risposta all’e-mail di un cliente partendo da tre fonti e segnala un prezzo mancante da verificare prima dell’invio',
@@ -569,7 +569,7 @@ export const copyAltHome = {
       cards: [
         {
           title: 'Hosting svizzero, IA a vostra scelta',
-          body: 'Hosting presso Infomaniak in Svizzera (ISO 27001:2022). Gli altri modelli di IA sono contrassegnati, e ricevono solo il contenuto del compito in questione.',
+          body: 'Hosting in Svizzera. Gli altri modelli di IA sono contrassegnati, e ricevono solo il contenuto del compito in questione.',
         },
         {
           title: 'L’accesso segue le vostre regole',

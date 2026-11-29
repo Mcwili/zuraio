@@ -89,6 +89,20 @@ function renderMain(copy) {
       </div>
     </section>
 
+  ${
+    copy.adminControls
+      ? `<section class="alt-section alt-section--tint" id="admin-controls">
+      <div class="wrap">
+        <div class="alt-section-head">
+          <h2>${copy.adminControls.heading}</h2>
+          <p class="lede alt-sub-max">${copy.adminControls.body}</p>
+        </div>
+        ${copy.entra ? `<p class="alt-security-fine-print">${copy.entra.body}</p>` : ''}
+      </div>
+    </section>`
+      : ''
+  }
+
     <section class="control alt-section alt-section--control" id="data-control" aria-labelledby="security-models-h">
       <canvas class="control-particles" data-control-particles aria-hidden="true"></canvas>
       <div class="wrap">
