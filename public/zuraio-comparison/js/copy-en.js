@@ -227,7 +227,7 @@ export const home = {
       {
         title: 'Swiss hosting with Infomaniak',
         bodyHtml:
-          'Zuraio\u2019s Swiss-hosted option uses infrastructure in Switzerland provided by <a href="https://www.infomaniak.com/en/certifications" rel="noopener noreferrer">Infomaniak</a>. Infomaniak is ISO 27001:2022 certified and holds the Swiss Hosting label.',
+          'Zuraio\u2019s Swiss-hosted option uses infrastructure in Switzerland provided by <a href="https://www.infomaniak.com/en/certifications" rel="noopener noreferrer">Infomaniak</a>. Infomaniak holds the Swiss Hosting label.',
       },
       { title: 'Access follows your rules', body: 'People work only with the information they are permitted to use.' },
       { title: 'Answers show their sources', body: 'Users can check where information came from before relying on it.' },

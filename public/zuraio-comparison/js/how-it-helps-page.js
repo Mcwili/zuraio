@@ -1,10 +1,10 @@
 import { getHowItHelpsCopy } from './copy-how-it-helps.js';
 import { renderAltHomeHeader, renderAltHomeFooter } from './alt-homepage-chrome.js';
-import { currentLocale, getLocaleFromPathname } from './path-locale.js';
+import { assetHref, currentLocale, getLocaleFromPathname } from './path-locale.js';
 import { resolveRouteFromLocation } from './site-routes.js';
-import { ALT_HOME_BUILT_WITH_ICON } from './alt-home-skill-icons.js';
-import { ALT_HOME_REASON_ICONS } from './alt-home-reason-icons.js';
-import { HOW_IT_HELPS_USE_CASE_ICONS, HOW_IT_HELPS_SKILL_ICONS } from './how-it-helps-icons.js';
+import { SKILLS_IMAGE_MANIFEST as manifest } from './skills-image-manifest.js';
+
+const WEBSITE_ASSETS = 'assets/zuraio-website-assets';
 
 function pageLocale() {
   return getLocaleFromPathname() ?? (document.documentElement.lang || 'en');
@@ -22,61 +22,89 @@ function routeHref(key) {
   return resolveRouteFromLocation(key, viewingLocale(), location.pathname);
 }
 
-function useCasesHtml(cards) {
-  return cards
-    .map(
-      (c, i) => `<article class="alt-home-skill-card alt-help-use-card">
-        <span class="alt-home-skill-card__icon" aria-hidden="true">${HOW_IT_HELPS_USE_CASE_ICONS[i] ?? ''}</span>
-        <h3 class="alt-home-skill-card__title">${c.title}</h3>
-        <p class="alt-home-skill-card__body">${c.body}</p>
-        <p class="alt-home-skill-card__sources alt-help-use-card__examples">${c.examples}</p>
-      </article>`,
-    )
-    .join('');
+function skillImage(block, locale) {
+  const sector = block.skillSector ?? 'architecture';
+  const sizes = manifest.sectors?.[sector]?.[locale] ?? manifest.sectors?.[sector]?.en;
+  if (!sizes?.desktop) return null;
+  const base = `zuraio/assets/skills/zuraio-skill-${sector}-${locale}`;
+  return {
+    src: assetHref(`${base}.webp`),
+    width: sizes.desktop.width,
+    height: sizes.desktop.height,
+    alt: block.title,
+  };
 }
 
-function skillsHtml(cards) {
-  return cards
-    .map(
-      (c, i) => `<article class="alt-home-skill-card">
-        <span class="alt-home-skill-card__icon" aria-hidden="true">${HOW_IT_HELPS_SKILL_ICONS[i] ?? ''}</span>
-        <h3 class="alt-home-skill-card__title">${c.title}</h3>
-        <p class="alt-home-skill-card__body">${c.body}</p>
-      </article>`,
-    )
-    .join('');
+function blockImage(copy, block) {
+  if (block.skillSector) {
+    return skillImage(block, copyLocale());
+  }
+  const inUse = copy.inUse?.[block.id];
+  if (!inUse?.file) return null;
+  return {
+    src: assetHref(`${WEBSITE_ASSETS}/${inUse.file}`),
+    width: inUse.width,
+    height: inUse.height,
+    alt: inUse.alt,
+  };
 }
 
-function rolesHtml(columns) {
-  return columns
-    .map(
-      (col) => `<article class="alt-help-role-col">
-        <h3 class="alt-help-role-col__title">${col.title}</h3>
-        <ul class="alt-help-role-col__list">${col.items.map((item) => `<li>${item}</li>`).join('')}</ul>
-      </article>`,
-    )
-    .join('');
+function featureMedia(img) {
+  if (!img) return '';
+  return `<figure class="alt-help-feature__figure">
+    <img
+      class="alt-help-feature__image"
+      src="${img.src}"
+      width="${img.width}"
+      height="${img.height}"
+      alt="${img.alt.replace(/"/g, '&quot;')}"
+      loading="lazy"
+      decoding="async"
+    />
+  </figure>`;
 }
 
-function peopleStripHtml(items) {
-  return items
-    .map(
-      (c, i) => `<div class="alt-home-reasons-strip__item" role="listitem">
-        <span class="alt-home-reasons-strip__icon" aria-hidden="true">${ALT_HOME_REASON_ICONS[i] ?? ''}</span>
-        <div class="alt-home-reasons-strip__text">
-          <h3 class="alt-home-reasons-strip__title">${c.title}</h3>
-          <p class="alt-home-reasons-strip__body">${c.body}</p>
-        </div>
-      </div>`,
-    )
-    .join('');
+function featureBlockHtml(block, copy, reverse = false) {
+  const img = blockImage(copy, block);
+  const mod = reverse ? ' alt-help-feature--reverse' : '';
+  const noMedia = img ? '' : ' alt-help-feature--text-only';
+  const sectionId = block.id === 'get-work-done' ? 'skills' : block.id;
+  return `<section class="alt-section alt-section--${reverse ? 'tint' : 'paper'} alt-help-feature${mod}${noMedia}" id="${sectionId}">
+    <div class="wrap alt-help-feature__grid">
+      <div class="alt-help-feature__copy">
+        <h2>${block.title}</h2>
+        <p class="lede">${block.body}</p>
+      </div>
+      ${featureMedia(img)}
+    </div>
+  </section>`;
+}
+
+function yourBrandHtml(brand) {
+  const src = assetHref(`${WEBSITE_ASSETS}/${brand.imageFile}`);
+  return `<section class="alt-section alt-section--paper alt-help-feature alt-help-feature--reverse" id="${brand.id}">
+    <div class="wrap alt-help-feature__grid">
+      <div class="alt-help-feature__copy">
+        <h2>${brand.title}</h2>
+        <p class="lede">${brand.body}</p>
+      </div>
+      <figure class="alt-help-feature__figure">
+        <img
+          class="alt-help-feature__image"
+          src="${src}"
+          width="${brand.imageWidth}"
+          height="${brand.imageHeight}"
+          alt="${brand.imageAlt.replace(/"/g, '&quot;')}"
+          loading="lazy"
+          decoding="async"
+        />
+      </figure>
+    </div>
+  </section>`;
 }
 
 function renderMain(copy) {
-  const builtChips = copy.skills.builtPills
-    .map((pill) => `<span class="alt-home-skills-built__chip">${pill}</span>`)
-    .join('');
-
+  const blocks = copy.blocks.map((block, i) => featureBlockHtml(block, copy, i % 2 === 1)).join('');
   return `
     <section class="alt-section alt-section--tint alt-help-hero">
       <div class="wrap">
@@ -89,55 +117,10 @@ function renderMain(copy) {
       </div>
     </section>
 
-    <section class="alt-section alt-section--paper" id="use-cases">
-      <div class="wrap">
-        <div class="alt-section-head">
-          <h2>${copy.useCases.heading}</h2>
-          <p class="lede">${copy.useCases.intro}</p>
-        </div>
-        <div class="alt-home-skills-grid alt-help-use-grid">${useCasesHtml(copy.useCases.cards)}</div>
-      </div>
-    </section>
+    ${blocks}
+    ${yourBrandHtml(copy.yourBrand)}
 
-    <section class="alt-section alt-section--tint" id="skills" aria-labelledby="help-skills-h">
-      <div class="wrap">
-        <div class="alt-section-head">
-          <span class="marker alt-skills-eyebrow">${copy.skills.eyebrow}</span>
-          <h2 id="help-skills-h">${copy.skills.heading}</h2>
-          <p class="lede">${copy.skills.intro}</p>
-        </div>
-        <div class="alt-home-skills-grid alt-help-skills-grid">${skillsHtml(copy.skills.cards)}</div>
-        <div class="alt-home-skills-built">
-          <div class="alt-home-skills-built__main">
-            <p class="alt-home-skills-built__label">
-              <span class="alt-home-skills-built__label-icon" aria-hidden="true">${ALT_HOME_BUILT_WITH_ICON}</span>
-              ${copy.skills.builtLabel}
-            </p>
-            <div class="alt-home-skills-built__chips">${builtChips}</div>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="alt-section alt-section--paper">
-      <div class="wrap">
-        <div class="alt-section-head">
-          <h2>${copy.roles.heading}</h2>
-        </div>
-        <div class="alt-help-roles-grid">${rolesHtml(copy.roles.columns)}</div>
-      </div>
-    </section>
-
-    <section class="alt-section alt-section--tint alt-help-people">
-      <div class="wrap">
-        <div class="alt-section-head">
-          <h2>${copy.people.heading}</h2>
-        </div>
-        <div class="alt-home-reasons-strip alt-help-people-strip" role="list">${peopleStripHtml(copy.people.items)}</div>
-      </div>
-    </section>
-
-    <section class="alt-section alt-section--paper alt-help-cta">
+    <section class="alt-section alt-section--tint alt-help-cta">
       <div class="wrap alt-help-cta__inner">
         <div>
           <h2>${copy.cta.heading}</h2>

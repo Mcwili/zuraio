@@ -18,9 +18,15 @@ export const copySecurity = {
       sub: 'Gehostet bei Infomaniak in der Schweiz. Der Zugriff folgt Ihren bestehenden Berechtigungen, und nichts wird ohne Ihr OK versendet.',
       trust: [
         'Gehostet bei Infomaniak in der Schweiz',
-        'ISO 27001:2022',
         'Ihre Daten werden nie zum Trainieren von KI-Modellen verwendet',
       ],
+    },
+    adminControls: {
+      heading: 'Was Ihre Administration steuert',
+      body: 'Administratoren legen fest, wer welche Skills, Werkzeuge und Modelle nutzen darf. Sie weisen Datenklassen zu, setzen Budgets pro Monat, Quartal oder Jahr und prüfen eine Aufzeichnung von Anfragen, Quellen und Freigaben. Das Firmenwissen ist in Bereichen organisiert, und jeder Bereich hat eigene Leserechte.',
+    },
+    entra: {
+      body: 'Bei der Anmeldung über Microsoft richtet Ihre IT die Anwendung in Ihrer eigenen Microsoft Entra ein und hält den Schlüssel. Sie können die Verbindung jederzeit abschalten.',
     },
     promises: {
       heading: 'Worauf Sie sich verlassen können.',
@@ -50,7 +56,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'KI-MODELLE',
       heading: 'Nie an einen einzigen KI-Anbieter gebunden.',
-      body: 'Zuraio wählt für jede Aufgabe ein passendes Modell: standardmässig in der Schweiz gehostet, andere nur, wenn Sie es zulassen. Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten und Ihre Skills bleiben bei Ihnen.',
+      body: 'Zuraio wählt für jede Aufgabe ein passendes Modell: standardmässig in der Schweiz gehostet, andere nur, wenn Sie es zulassen. Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten bleiben unter Ihrer Kontrolle; Ihre Skills bleiben im Skill-Tresor Ihres Unternehmens.',
       cards: [
         {
           title: 'Schweizer Standard.',
@@ -118,9 +124,15 @@ export const copySecurity = {
       sub: 'Hosted by Infomaniak in Switzerland. Access follows your existing permissions, and nothing is sent without your OK.',
       trust: [
         'Hosted by Infomaniak in Switzerland',
-        'ISO 27001:2022',
         'Your data is never used to train AI models',
       ],
+    },
+    adminControls: {
+      heading: 'What your administrator controls',
+      body: 'Administrators decide who can use which skills, tools and models. They assign data classes, set budgets by month, quarter or year, and review a record of requests, sources and approvals. Company knowledge is organised in areas, and each area has its own read rights.',
+    },
+    entra: {
+      body: 'For Microsoft sign-in, your IT creates the application in your own Microsoft Entra and holds the key. You can switch it off at any time.',
     },
     promises: {
       heading: 'What you can rely on.',
@@ -150,7 +162,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'AI MODELS',
       heading: 'Never locked into a single AI provider.',
-      body: 'Zuraio chooses a suitable model for each task: Swiss-hosted by default, others only when you allow them. If a provider changes its prices, terms or availability, you switch models. Your data and your skills stay with you.',
+      body: 'Zuraio chooses a suitable model for each task: Swiss-hosted by default, others only when you allow them. If a provider changes its prices, terms or availability, you switch models. Your data stays under your control, and your skills stay in your company’s skill vault.',
       cards: [
         {
           title: 'Swiss default.',
@@ -218,9 +230,15 @@ export const copySecurity = {
       sub: 'Hébergé par Infomaniak en Suisse. L’accès suit vos autorisations existantes, et rien n’est envoyé sans votre feu vert.',
       trust: [
         'Hébergé par Infomaniak en Suisse',
-        'ISO 27001:2022',
         'Vos données ne servent jamais à entraîner des modèles d’IA',
       ],
+    },
+    adminControls: {
+      heading: 'Ce que votre administrateur contrôle',
+      body: 'Les administrateurs décident qui peut utiliser quels skills, outils et modèles. Ils attribuent des classes de données, fixent des budgets par mois, trimestre ou année, et consultent une trace des demandes, des sources et des validations. Les connaissances de l’entreprise sont organisées par domaines, et chaque domaine a ses propres droits de lecture.',
+    },
+    entra: {
+      body: 'Pour la connexion Microsoft, votre informatique crée l’application dans votre propre Microsoft Entra et détient la clé. Vous pouvez la désactiver à tout moment.',
     },
     promises: {
       heading: 'Ce sur quoi vous pouvez compter.',
@@ -250,7 +268,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'MODÈLES D’IA',
       heading: 'Jamais dépendant d’un seul fournisseur d’IA.',
-      body: 'Zuraio choisit un modèle adapté à chaque tâche : hébergé en Suisse par défaut, d’autres seulement si vous les autorisez. Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données et vos skills restent chez vous.',
+      body: 'Zuraio choisit un modèle adapté à chaque tâche : hébergé en Suisse par défaut, d’autres seulement si vous les autorisez. Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données restent sous votre contrôle ; vos skills restent dans le coffre-fort de skills de votre entreprise.',
       cards: [
         {
           title: 'Suisse par défaut.',
@@ -318,9 +336,15 @@ export const copySecurity = {
       sub: 'Hosting presso Infomaniak in Svizzera. L’accesso segue le vostre autorizzazioni esistenti, e nulla viene inviato senza il vostro via libera.',
       trust: [
         'Hosting presso Infomaniak in Svizzera',
-        'ISO 27001:2022',
         'I vostri dati non vengono mai usati per addestrare modelli di IA',
       ],
+    },
+    adminControls: {
+      heading: 'Cosa controlla il vostro amministratore',
+      body: 'Gli amministratori decidono chi può usare quali skill, strumenti e modelli. Assegnano classi di dati, impostano budget per mese, trimestre o anno e rivedono una registrazione di richieste, fonti e approvazioni. Le conoscenze aziendali sono organizzate per aree, e ogni area ha i propri diritti di lettura.',
+    },
+    entra: {
+      body: 'Per l’accesso con Microsoft, la vostra informatica crea l’applicazione nel vostro Microsoft Entra e conserva la chiave. Potete disattivarla in qualsiasi momento.',
     },
     promises: {
       heading: 'Su cosa potete contare.',
@@ -350,7 +374,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'MODELLI DI IA',
       heading: 'Mai vincolati a un solo fornitore di IA.',
-      body: 'Zuraio sceglie un modello adatto a ogni compito: con hosting in Svizzera per impostazione predefinita, altri solo se li autorizzate. Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati e le vostre skill restano da voi.',
+      body: 'Zuraio sceglie un modello adatto a ogni compito: con hosting in Svizzera per impostazione predefinita, altri solo se li autorizzate. Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati restano sotto il vostro controllo; le vostre skill restano nel deposito skill della vostra azienda.',
       cards: [
         {
           title: 'Svizzera di base.',

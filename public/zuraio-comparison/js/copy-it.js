@@ -232,7 +232,7 @@ export const home = {
       {
         title: 'Hosting svizzero con Infomaniak',
         bodyHtml:
-          'L’opzione Zuraio con hosting in Svizzera utilizza l’infrastruttura di <a href="https://www.infomaniak.com/en/certifications" rel="noopener noreferrer">Infomaniak</a> situata in Svizzera. Infomaniak è certificata ISO 27001:2022 e dispone del marchio Swiss Hosting.',
+          'L’opzione Zuraio con hosting in Svizzera utilizza l’infrastruttura di <a href="https://www.infomaniak.com/en/certifications" rel="noopener noreferrer">Infomaniak</a> situata in Svizzera. Infomaniak dispone del marchio Swiss Hosting.',
       },
       {
         title: 'Accesso secondo le vostre regole',

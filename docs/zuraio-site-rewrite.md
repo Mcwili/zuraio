@@ -239,8 +239,8 @@ The six ready-made skill cards and the «Built with you» chip box live on **how
 - DE: Gehostet bei Infomaniak in der Schweiz. Der Zugriff folgt Ihren bestehenden Berechtigungen, und nichts wird ohne Ihr OK versendet.
 
 **Trust list** (3 lines with ticks, the homepage component)
-- EN: Hosted by Infomaniak in Switzerland / ISO 27001:2022 / Your data is never used to train AI models
-- DE: Gehostet bei Infomaniak in der Schweiz / ISO 27001:2022 / Ihre Daten werden nie zum Trainieren von KI-Modellen verwendet
+- EN: Swiss hosting as standard / Works with bexio, Abacus and Microsoft 365 / Your data is never used to train AI models
+- DE: Schweizer Hosting als Standard / Arbeitet mit bexio, Abacus und Microsoft 365 / Ihre Daten werden nie zum Trainieren von KI-Modellen verwendet
 
 ### Section: Five promises (cards with icons, 3 + 2 grid)
 **H2**
@@ -555,8 +555,8 @@ The six ready-made skill cards and the «Built with you» chip box live on **how
 ### Group 3: For your IT team / Für Ihr IT-Team
 
 **Where is our data stored? / Wo werden unsere Daten gespeichert?**
-- EN: In Swiss hosting at Infomaniak (ISO 27001:2022). Hybrid and on-premise set-ups are possible on request.
-- DE: Im Schweizer Hosting bei Infomaniak (ISO 27001:2022). Hybride Lösungen oder der Betrieb auf eigenen Servern sind auf Anfrage möglich.
+- EN: In Swiss hosting at Infomaniak. Hybrid and on-premise set-ups are possible on request.
+- DE: Im Schweizer Hosting bei Infomaniak. Hybride Lösungen oder der Betrieb auf eigenen Servern sind auf Anfrage möglich.
 
 **Can external AI models be switched off? / Lassen sich externe KI-Modelle abschalten?**
 - EN: Yes. You decide which models are allowed, and you can limit Zuraio to Swiss-hosted models only.

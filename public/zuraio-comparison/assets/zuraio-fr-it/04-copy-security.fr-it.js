@@ -15,7 +15,6 @@
       sub: 'Hébergé par Infomaniak en Suisse. L’accès suit vos autorisations existantes, et rien n’est envoyé sans votre feu vert.',
       trust: [
         'Hébergé par Infomaniak en Suisse',
-        'ISO 27001:2022',
         'Vos données ne servent jamais à entraîner des modèles d’IA',
       ],
     },
@@ -116,7 +115,6 @@
       sub: 'Hosting presso Infomaniak in Svizzera. L’accesso segue le vostre autorizzazioni esistenti, e nulla viene inviato senza il vostro via libera.',
       trust: [
         'Hosting presso Infomaniak in Svizzera',
-        'ISO 27001:2022',
         'I vostri dati non vengono mai usati per addestrare modelli di IA',
       ],
     },

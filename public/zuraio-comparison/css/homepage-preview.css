@@ -3374,6 +3374,44 @@ body[data-alt-chrome] .alt-help-cta__inner {
   gap: 1.5rem;
 }
 
+body[data-alt-chrome] .alt-help-feature__grid {
+  display: grid;
+  gap: 2rem;
+  align-items: center;
+}
+
+@media (min-width: 768px) {
+  body[data-alt-chrome] .alt-help-feature__grid {
+    grid-template-columns: 1fr 1fr;
+  }
+
+  body[data-alt-chrome] .alt-help-feature--reverse .alt-help-feature__copy {
+    order: 2;
+  }
+
+  body[data-alt-chrome] .alt-help-feature--reverse .alt-help-feature__figure {
+    order: 1;
+  }
+
+  body[data-alt-chrome] .alt-help-feature--text-only .alt-help-feature__grid {
+    grid-template-columns: 1fr;
+    max-width: 42rem;
+  }
+}
+
+body[data-alt-chrome] .alt-help-feature__image {
+  width: 100%;
+  height: auto;
+  border-radius: var(--radius-lg, 12px);
+  border: 1px solid var(--hairline, rgba(0, 0, 0, 0.08));
+}
+
+body[data-alt-chrome] .alt-int-group__note {
+  font-size: 0.9375rem;
+  color: var(--ink-secondary, #5c5c5c);
+  margin: 0 0 0.5rem;
+}
+
 /* —— Contact page —— */
 body[data-alt-chrome] .alt-contact-hero h1 {
   font-size: clamp(2.25rem, 4vw + 0.5rem, 3.5rem);

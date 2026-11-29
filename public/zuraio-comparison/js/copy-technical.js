@@ -107,6 +107,10 @@ export const copyTechnical = {
         { label: 'The approval', text: 'who checked and released it.' },
       ],
     },
+    controlSettings: {
+      heading: 'Control settings',
+      body: 'Each function can use a different approved model, with limits on time and steps, a defined scope of actions, and approval rules. The model catalogue records provider, hosting region and protection class for every model. Administrators can test who would be allowed to do what before they change a permission, and set budgets and guardrails for requests, files, web access and integrations.',
+    },
     deployment: {
       heading: 'What we document for every set-up.',
       items: [
@@ -236,6 +240,10 @@ export const copyTechnical = {
         { label: 'Das Ergebnis', text: 'was Zuraio erstellt hat.' },
         { label: 'Die Freigabe', text: 'wer es geprüft und freigegeben hat.' },
       ],
+    },
+    controlSettings: {
+      heading: 'Kontrolleinstellungen',
+      body: 'Jede Funktion kann ein anderes freigegebenes Modell nutzen, mit Grenzen für Zeit und Schritte, einem festgelegten Handlungsumfang und Freigaberegeln. Der Modellkatalog erfasst Anbieter, Hosting-Region und Schutzklasse für jedes Modell. Administratoren können testen, wer etwas dürfen würde, bevor sie eine Berechtigung ändern, und Budgets sowie Leitplanken für Anfragen, Dateien, Webzugriff und Integrationen setzen.',
     },
     deployment: {
       heading: 'Was wir bei jeder Lösung dokumentieren.',
@@ -367,6 +375,10 @@ export const copyTechnical = {
         { label: 'La validation', text: 'qui l’a vérifié et libéré.' },
       ],
     },
+    controlSettings: {
+      heading: 'Paramètres de contrôle',
+      body: 'Chaque fonction peut utiliser un modèle approuvé différent, avec des limites de temps et d’étapes, un périmètre d’actions défini et des règles de validation. Le catalogue de modèles enregistre le fournisseur, la région d’hébergement et la classe de protection pour chaque modèle. Les administrateurs peuvent tester qui serait autorisé à faire quoi avant de modifier une permission, et fixer des budgets et des garde-fous pour les demandes, les fichiers, l’accès web et les intégrations.',
+    },
     deployment: {
       heading: 'Ce que nous documentons pour chaque mise en place.',
       items: [
@@ -496,6 +508,10 @@ export const copyTechnical = {
         { label: 'Il risultato', text: 'cosa ha prodotto Zuraio.' },
         { label: 'L’approvazione', text: 'chi l’ha verificato e rilasciato.' },
       ],
+    },
+    controlSettings: {
+      heading: 'Impostazioni di controllo',
+      body: 'Ogni funzione può usare un modello approvato diverso, con limiti di tempo e di passi, un ambito di azioni definito e regole di approvazione. Il catalogo modelli registra fornitore, regione di hosting e classe di protezione per ogni modello. Gli amministratori possono testare chi sarebbe autorizzato a fare cosa prima di cambiare un permesso, e impostare budget e limiti per richieste, file, accesso web e integrazioni.',
     },
     deployment: {
       heading: 'Cosa documentiamo per ogni configurazione.',
