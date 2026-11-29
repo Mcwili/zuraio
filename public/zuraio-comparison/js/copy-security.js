@@ -56,7 +56,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'KI-MODELLE',
       heading: 'Nie an einen einzigen KI-Anbieter gebunden.',
-      body: 'Zuraio wählt für jede Aufgabe ein passendes Modell: standardmässig in der Schweiz gehostet, andere nur, wenn Sie es zulassen. Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten und Ihre Skills bleiben bei Ihnen.',
+      body: 'Zuraio wählt für jede Aufgabe ein passendes Modell: standardmässig in der Schweiz gehostet, andere nur, wenn Sie es zulassen. Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten bleiben unter Ihrer Kontrolle; Ihre Skills bleiben im Skill-Tresor Ihres Unternehmens.',
       cards: [
         {
           title: 'Schweizer Standard.',
@@ -162,7 +162,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'AI MODELS',
       heading: 'Never locked into a single AI provider.',
-      body: 'Zuraio chooses a suitable model for each task: Swiss-hosted by default, others only when you allow them. If a provider changes its prices, terms or availability, you switch models. Your data and your skills stay with you.',
+      body: 'Zuraio chooses a suitable model for each task: Swiss-hosted by default, others only when you allow them. If a provider changes its prices, terms or availability, you switch models. Your data stays under your control, and your skills stay in your company’s skill vault.',
       cards: [
         {
           title: 'Swiss default.',
@@ -268,7 +268,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'MODÈLES D’IA',
       heading: 'Jamais dépendant d’un seul fournisseur d’IA.',
-      body: 'Zuraio choisit un modèle adapté à chaque tâche : hébergé en Suisse par défaut, d’autres seulement si vous les autorisez. Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données et vos skills restent chez vous.',
+      body: 'Zuraio choisit un modèle adapté à chaque tâche : hébergé en Suisse par défaut, d’autres seulement si vous les autorisez. Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données restent sous votre contrôle ; vos skills restent dans le coffre-fort de skills de votre entreprise.',
       cards: [
         {
           title: 'Suisse par défaut.',
@@ -374,7 +374,7 @@ export const copySecurity = {
     models: {
       eyebrow: 'MODELLI DI IA',
       heading: 'Mai vincolati a un solo fornitore di IA.',
-      body: 'Zuraio sceglie un modello adatto a ogni compito: con hosting in Svizzera per impostazione predefinita, altri solo se li autorizzate. Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati e le vostre skill restano da voi.',
+      body: 'Zuraio sceglie un modello adatto a ogni compito: con hosting in Svizzera per impostazione predefinita, altri solo se li autorizzate. Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati restano sotto il vostro controllo; le vostre skill restano nel deposito skill della vostra azienda.',
       cards: [
         {
           title: 'Svizzera di base.',

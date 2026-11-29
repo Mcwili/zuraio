@@ -91,7 +91,7 @@ export const copyAltHome = {
       heading: 'Nichts verlässt den Betrieb ohne Ihr OK.',
       intro: 'Standardmässig Schweiz. Nie abhängig von einem einzigen KI-Anbieter.',
       introSupport:
-        'Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten und Ihre Skills bleiben bei Ihnen.',
+        'Ändert ein Anbieter Preise, Bedingungen oder Verfügbarkeit, wechseln Sie das Modell. Ihre Daten bleiben unter Ihrer Kontrolle; Ihre Skills bleiben im Skill-Tresor Ihres Unternehmens.',
       cards: [
         {
           title: 'Schweizer Hosting, Ihre Wahl der KI',
@@ -249,7 +249,7 @@ export const copyAltHome = {
       heading: 'Nothing leaves your company without your OK.',
       intro: 'Swiss by default. Never locked into a single AI provider.',
       introSupport:
-        'If a provider changes its prices, terms or availability, you switch models. Your data and your skills stay with you.',
+        'If a provider changes its prices, terms or availability, you switch models. Your data stays under your control, and your skills stay in your company’s skill vault.',
       cards: [
         {
           title: 'Swiss hosting, your choice of AI',
@@ -407,7 +407,7 @@ export const copyAltHome = {
       heading: 'Rien ne quitte votre entreprise sans votre feu vert.',
       intro: 'Suisse par défaut. Jamais dépendant d’un seul fournisseur d’IA.',
       introSupport:
-        'Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données et vos skills restent chez vous.',
+        'Si un fournisseur modifie ses prix, ses conditions ou sa disponibilité, vous changez de modèle. Vos données restent sous votre contrôle ; vos skills restent dans le coffre-fort de skills de votre entreprise.',
       cards: [
         {
           title: 'Hébergement suisse, IA de votre choix',
@@ -565,7 +565,7 @@ export const copyAltHome = {
       heading: 'Nulla lascia la vostra azienda senza il vostro via libera.',
       intro: 'Svizzera per impostazione predefinita. Mai vincolati a un solo fornitore di IA.',
       introSupport:
-        'Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati e le vostre skill restano da voi.',
+        'Se un fornitore cambia prezzi, condizioni o disponibilità, cambiate modello. I vostri dati restano sotto il vostro controllo; le vostre skill restano nel deposito skill della vostra azienda.',
       cards: [
         {
           title: 'Hosting svizzero, IA a vostra scelta',

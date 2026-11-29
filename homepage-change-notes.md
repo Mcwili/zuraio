@@ -8,7 +8,7 @@
 - Fifth hero trust-bar item: choice of AI model, linked to `#models` on the technical architecture page
 - Revised homepage section order: Hero → Recognise this? → More than a Chatbot → Data Control → See Your Assistant Working → Integrations → AI Governance → FAQ → Why We Built It → Final CTA
 - ChatGPT / Microsoft Copilot / Zuraio three-column comparison beneath the animated routes diagram
-- Infomaniak hosting information in the Data Control section (ISO 27001:2022 certification attributed to Infomaniak, not Zuraio)
+- Data Control copy: Swiss hosting as standard; no ISO 27001 certification claims on the live homepage (hero trust and related strings match `copy-alt-home.js`)
 - Three concrete example questions in See Your Assistant Working
 - Named integration categories: Microsoft 365, SharePoint, Exchange, Teams, CRM, ERP, MCP, REST API
 - Clearer AI Governance heading: “A clear record from request to approval” (localized)
